@@ -1,6 +1,28 @@
 (function () {
   'use strict';
 
+  // Critical fix: Ensure mobile scrolling works
+  // Remove any potential scroll blocking on mobile devices
+  if (window.innerWidth <= 768 || ('ontouchstart' in window)) {
+    // Ensure body and html allow scrolling
+    document.documentElement.style.overflowY = 'scroll';
+    document.documentElement.style.webkitOverflowScrolling = 'touch';
+    document.body.style.overflowY = 'scroll';
+    document.body.style.webkitOverflowScrolling = 'touch';
+    document.body.style.touchAction = 'pan-y';
+    
+    // Prevent any element from blocking touch events
+    document.addEventListener('touchmove', function(e) {
+      // Allow default scroll behavior
+    }, { passive: true });
+    
+    // Ensure scrolling is enabled after page load
+    window.addEventListener('load', function() {
+      document.documentElement.style.overflowY = 'scroll';
+      document.body.style.overflowY = 'scroll';
+    });
+  }
+
   // Page enter transition for product page
   var productPageMain = document.querySelector('.product-page-main');
   if (productPageMain) {
