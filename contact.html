@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Contact — FLOENZY™</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="announcement-bar">
+    <span class="announcement-text">Now Available on Amazon</span>
+  </aside>
+
+  <header class="site-header">
+    <nav class="nav-inner">
+      <a href="index.html" class="logo-link" aria-label="FLOENZY Home">
+        <img src="Floenzy_Logo.png" alt="FLOENZY™" class="logo-img">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Product</a></li>
+        <li><a href="ourstory.html">Our Story</a></li>
+        <li><a href="aboutus.html">About</a></li>
+        <li><a href="#" class="nav-inactive" aria-disabled="true">Cart</a></li>
+        <li><a href="#" class="nav-inactive" aria-disabled="true">Checkout</a></li>
+        <li><a href="contact.html" class="nav-active">Contact</a></li>
+      </ul>
+      <button type="button" class="nav-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="contact-main">
+    <section class="contact-section">
+      <h1 class="contact-title">Contact FLOENZY™</h1>
+      <p class="contact-intro">
+        We're here to help. Whether you have a question about your order, warranty, wholesale opportunities, or anything else — our team is ready to support you.
+      </p>
+
+      <div class="contact-info-block">
+        <p class="contact-detail"><strong>Email</strong> <a href="mailto:info@floenzy.com">info@floenzy.com</a></p>
+        <p class="contact-detail"><strong>Phone</strong> <a href="tel:08008885678">0800 888 5678</a></p>
+        <p class="contact-detail"><strong>Hours</strong> Monday–Friday, 9am–5pm (UK time)</p>
+      </div>
+
+      <p class="contact-instruction">
+        For order support, warranty queries, product questions, or wholesale enquiries, please use the contact form below.
+      </p>
+
+      <p class="contact-service-promise">
+        Typical response time: within 24 hours on business days.
+      </p>
+
+      <form id="contact-form" class="contact-form">
+        <div class="form-row">
+          <label for="contact-name">Name</label>
+          <input type="text" id="contact-name" name="name" required>
+        </div>
+
+        <div class="form-row">
+          <label for="contact-email">Email</label>
+          <input type="email" id="contact-email" name="email" required>
+        </div>
+
+        <div class="form-row">
+          <label for="contact-subject">Subject</label>
+          <select id="contact-subject" name="subject" required>
+            <option value="">Please select...</option>
+            <option value="order-support">Order Support</option>
+            <option value="warranty">Warranty</option>
+            <option value="wholesale">Wholesale</option>
+            <option value="general-enquiry">General Enquiry</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="6" required></textarea>
+        </div>
+
+        <div class="form-row form-actions">
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </div>
+      </form>
+
+      <div id="form-success" class="form-success" hidden>
+        <p>Thank you for your message. We'll get back to you within 24 hours on business days.</p>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-copyright">
+        <p class="footer-text">© 2026 FLOENZY™ Refined Water. Elevated Living.</p>
+      </div>
+      
+      <nav class="footer-links">
+        <a href="privacy-policy.html" class="footer-link">Privacy Policy</a>
+        <span class="footer-separator">|</span>
+        <a href="terms-conditions.html" class="footer-link">Terms & Conditions</a>
+        <span class="footer-separator">|</span>
+        <a href="shipping-policy.html" class="footer-link">Shipping Policy</a>
+        <span class="footer-separator">|</span>
+        <a href="returns-policy.html" class="footer-link">Returns Policy</a>
+        <span class="footer-separator">|</span>
+        <a href="warranty.html" class="footer-link">Warranty</a>
+        <span class="footer-separator">|</span>
+        <a href="faq.html" class="footer-link">FAQ</a>
+      </nav>
+      
+      <div class="footer-social">
+        <a href="#" class="footer-social-link" aria-label="Instagram">
+          <span>Instagram</span>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="TikTok">
+          <span>TikTok</span>
+        </a>
+        <a href="#" class="footer-social-link" aria-label="Facebook">
+          <span>Facebook</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
